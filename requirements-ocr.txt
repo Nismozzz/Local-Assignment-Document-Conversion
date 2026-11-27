@@ -1,0 +1,5 @@
+pix2text==1.1.7
+cnocr==2.3.3
+cnstd==1.2.8
+# CnStd 1.2.8 still uses resolve_model_key, removed in RapidOCR 3.10.
+rapidocr==3.9.1
